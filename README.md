@@ -13,7 +13,7 @@
 | Slot | Project | What it is |
 |:---:|---|---|
 | 01 | [**Lil Oil Museum**](https://github.com/LauraEnjuto/lil-oil-museum) | Ten of my oil paintings in 3D. Click one and walk into it. |
-| 02 | **TFT Meta** | Tier lists, stage plans and a team builder for Teamfight Tactics. Opening soon! |
+| 02 | [**TFT Meta**](https://github.com/LauraEnjuto/tft-meta) | Tier lists, stage plans and a team builder for Teamfight Tactics. |
 | 03 | *Empty slot* | Something new is on the way :3 |
 
 <p align="center"><sub>Femme Soule is a character from <i>PUKEY GODDESS SHOT TRICK</i>. Pixel art: freebie by <a href="https://ko-fi.com/chibilab">ChibiLab</a></sub></p>
