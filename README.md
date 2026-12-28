@@ -15,4 +15,4 @@
 | 01 | [**Lil Oil Museum**](https://github.com/LauraEnjuto/lil-oil-museum) | Ten of my oil paintings in 3D. Click one and walk into it. |
 | 02 | *Empty slot* | Something new is on the way :3 |
 
-<p align="center"><sub>Pixel character: <a href="https://ko-fi.com/chibilab">Femme Soule by ChibiLab</a></sub></p>
+<p align="center"><sub>Femme Soule is a character from <i>PUKEY GODDESS SHOT TRICK</i>. Pixel art: freebie by <a href="https://ko-fi.com/chibilab">ChibiLab</a></sub></p>
