@@ -12,7 +12,7 @@
 
 | Slot | Project | What it is |
 |:---:|---|---|
-| 01 | [**Mysteary**](https://www.youtube.com/watch?v=BmFOhRUMAX8) | 🍵 *In development.* My master’s final project, now growing into a full game with [Popurrí Games](https://www.youtube.com/@Popurr%C3%ADGamesDEVs). Click for the trailer! |
+| 01 | [**Mysteary**](https://www.youtube.com/watch?v=BmFOhRUMAX8) | *In development.* My master’s final project, now growing into a full game with [Popurrí Games](https://www.youtube.com/@Popurr%C3%ADGamesDEVs). Click for the trailer! |
 | 02 | [**Lil Oil Museum**](https://github.com/LauraEnjuto/lil-oil-museum) | Ten of my oil paintings in 3D. Click one and walk into it. |
 | 03 | [**TFT Meta**](https://github.com/LauraEnjuto/tft-meta) | Tier lists, stage plans and a team builder for Teamfight Tactics. |
 | 04 | *Empty slot* | Something new is on the way :3 |
