@@ -3,9 +3,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.instagram.com/lauraenjuto3d/"><img src="assets/choice-instagram.svg" width="207" alt="My art on Instagram" /></a>
-  <a href="https://www.linkedin.com/in/laura-enjuto-casado/"><img src="assets/choice-linkedin.svg" width="207" alt="LinkedIn" /></a>
-  <a href="https://myanimelist.net/profile/TsunZaoldyeck"><img src="assets/choice-anime.svg" width="207" alt="My anime list on MyAnimeList" /></a>
+  <a href="https://www.instagram.com/lauraenjuto3d/"><img src="assets/choice-instagram.svg" width="174" alt="My art on Instagram" /></a>
+  <a href="https://lauraenjuto.itch.io/"><img src="assets/choice-itch.svg" width="120" alt="My games on itch.io" /></a>
+  <a href="https://www.linkedin.com/in/laura-enjuto-casado/"><img src="assets/choice-linkedin.svg" width="156" alt="LinkedIn" /></a>
+  <a href="https://myanimelist.net/profile/TsunZaoldyeck"><img src="assets/choice-anime.svg" width="165" alt="My anime list on MyAnimeList" /></a>
 </p>
 
 <h3 align="center"><img src="assets/save-title.svg" width="312" alt="Save files" /></h3>
