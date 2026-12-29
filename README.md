@@ -11,10 +11,10 @@
 <h3 align="center"><img src="assets/save-title.svg" width="416" alt="Save files" /></h3>
 
 <p align="center">
-  <a href="https://www.youtube.com/watch?v=BmFOhRUMAX8"><img src="assets/save-mysteary.svg" width="416" alt="Slot 01: Mysteary. In development: my master’s final project, now growing into a full game. Watch the trailer!" /></a>
-  <a href="https://github.com/LauraEnjuto/lil-oil-museum"><img src="assets/save-museum.svg" width="416" alt="Slot 02: Lil Oil Museum. Ten of my oil paintings in 3D. Click one and walk into it." /></a>
-  <a href="https://github.com/LauraEnjuto/tft-meta"><img src="assets/save-tft.svg" width="416" alt="Slot 03: TFT Meta. Tier lists, stage plans and a team builder for Teamfight Tactics." /></a>
-  <a href="https://github.com/LauraEnjuto/Photon-Multiplayer"><img src="assets/save-pegtop.svg" width="416" alt="Slot 04: Peg-Top Mayhem. A multiplayer arena game with bunnies and spinning tops. Play it in your browser!" /></a>
+  <a href="https://www.youtube.com/watch?v=BmFOhRUMAX8" title="▶ Watch the Mysteary trailer"><img src="assets/save-mysteary.svg" width="416" alt="Slot 01: Mysteary. In development: my master’s final project, now growing into a full game. Watch the trailer!" /></a>
+  <a href="https://github.com/LauraEnjuto/lil-oil-museum" title="▶ Open Lil Oil Museum on GitHub"><img src="assets/save-museum.svg" width="416" alt="Slot 02: Lil Oil Museum. Ten of my oil paintings in 3D. Click one and walk into it." /></a>
+  <a href="https://github.com/LauraEnjuto/tft-meta" title="▶ Open TFT Meta on GitHub"><img src="assets/save-tft.svg" width="416" alt="Slot 03: TFT Meta. Tier lists, stage plans and a team builder for Teamfight Tactics." /></a>
+  <a href="https://github.com/LauraEnjuto/Photon-Multiplayer" title="▶ Open Peg-Top Mayhem on GitHub"><img src="assets/save-pegtop.svg" width="416" alt="Slot 04: Peg-Top Mayhem. A multiplayer arena game with bunnies and spinning tops. Play it in your browser!" /></a>
   <img src="assets/save-empty-1.svg" width="416" alt="Slot 05: empty. More is on the way :3" />
   <img src="assets/save-empty-2.svg" width="416" alt="Slot 06: empty. No data." />
 </p>
