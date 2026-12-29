@@ -15,6 +15,7 @@
 | 01 | [**Mysteary**](https://www.youtube.com/watch?v=BmFOhRUMAX8) | *In development.* My master’s final project, now growing into a full game with [Popurrí Games](https://www.youtube.com/@Popurr%C3%ADGamesDEVs). Click for the trailer! |
 | 02 | [**Lil Oil Museum**](https://github.com/LauraEnjuto/lil-oil-museum) | Ten of my oil paintings in 3D. Click one and walk into it. |
 | 03 | [**TFT Meta**](https://github.com/LauraEnjuto/tft-meta) | Tier lists, stage plans and a team builder for Teamfight Tactics. |
-| 04 | *Empty slot* | Something new is on the way :3 |
+| 04 | [**Peg-Top Mayhem**](https://github.com/LauraEnjuto/Photon-Multiplayer) | A multiplayer arena game with bunnies and spinning tops. [Play it in your browser](https://lauraenjuto.itch.io/peg-top-mayhem), against bots or with friends! |
+| 05 | *Empty slot* | Something new is on the way :3 |
 
 <p align="center"><sub>Femme Soule is a character from <i>PUKEY GODDESS SHOT TRICK</i>. Pixel art: freebie by <a href="https://ko-fi.com/chibilab">ChibiLab</a></sub></p>
