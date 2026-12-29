@@ -14,11 +14,11 @@
   <a href="https://www.youtube.com/watch?v=BmFOhRUMAX8"><img src="assets/save-mysteary.svg" width="416" alt="Slot 01: Mysteary. In development: my master’s final project, now growing into a full game. Watch the trailer!" /></a>
   <a href="https://github.com/LauraEnjuto/lil-oil-museum"><img src="assets/save-museum.svg" width="416" alt="Slot 02: Lil Oil Museum. Ten of my oil paintings in 3D. Click one and walk into it." /></a>
   <a href="https://github.com/LauraEnjuto/tft-meta"><img src="assets/save-tft.svg" width="416" alt="Slot 03: TFT Meta. Tier lists, stage plans and a team builder for Teamfight Tactics." /></a>
-  <a href="https://lauraenjuto.itch.io/peg-top-mayhem"><img src="assets/save-pegtop.svg" width="416" alt="Slot 04: Peg-Top Mayhem. A multiplayer arena game with bunnies and spinning tops. Play it in your browser!" /></a>
+  <a href="https://github.com/LauraEnjuto/Photon-Multiplayer"><img src="assets/save-pegtop.svg" width="416" alt="Slot 04: Peg-Top Mayhem. A multiplayer arena game with bunnies and spinning tops. Play it in your browser!" /></a>
   <img src="assets/save-empty-1.svg" width="416" alt="Slot 05: empty. More is on the way :3" />
   <img src="assets/save-empty-2.svg" width="416" alt="Slot 06: empty. No data." />
 </p>
 
-<p align="center"><sub>Mysteary is made with <a href="https://www.youtube.com/@Popurr%C3%ADGamesDEVs">Popurrí Games</a> · See the <a href="https://github.com/LauraEnjuto/Photon-Multiplayer">code of Peg-Top Mayhem</a></sub></p>
+<p align="center"><sub>Mysteary is made with <a href="https://www.youtube.com/@Popurr%C3%ADGamesDEVs">Popurrí Games</a> · Play <a href="https://lauraenjuto.itch.io/peg-top-mayhem">Peg-Top Mayhem on itch.io</a></sub></p>
 
 <p align="center"><sub>Femme Soule is a character from <i>PUKEY GODDESS SHOT TRICK</i>. Pixel art: freebie by <a href="https://ko-fi.com/chibilab">ChibiLab</a></sub></p>
